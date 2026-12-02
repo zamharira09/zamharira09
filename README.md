@@ -6,7 +6,6 @@ I'm a 5th-semester Informatics Engineering student at Politeknik Negeri Lhokseum
 
 - **Currently building:** Web & mobile applications, automation workflows, and AI-assisted tools.
 - **Currently exploring:** Software architecture, mobile app development, and server & network administration.
-- **Open for Internship** (starting January 2027) in *Software Engineering, Web/Mobile Development, or IT Infrastructure*.
 - **Ask me about:** Python, Flutter, PHP, Java, SQL, or Server Setup.
 - **Connect with me:** [Email](mailto:zamharil23919@gmail.com) • [LinkedIn](https://www.linkedin.com/in/zam-harira)
 
